@@ -1,0 +1,155 @@
+/* General body and container styles */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #1e1e2f;  /* Fondo oscuro, de acuerdo con tu tema */
+  margin: 0;
+  padding: 0;
+  color: #fff; /* Texto blanco para contraste */
+}
+
+.simulador-container {
+  width: 80%;
+  margin: 0 auto;
+  padding: 30px;
+  background-color: #2b2b3e; /* Fondo más suave para el contenedor */
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin-top: 30px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  text-align: center;
+  color: #4CAF50;  /* Verde claro para el título */
+  margin-bottom: 20px;
+}
+
+h3 {
+  font-size: 1.5rem;
+  color: #4CAF50;
+  margin-bottom: 15px;
+}
+
+/* Form styles */
+.simulador-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-section {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #b3b3b3; /* Color gris para los labels */
+}
+
+.input {
+  padding: 10px;
+  border: 1px solid #444; /* Bordes más suaves y oscuros */
+  border-radius: 5px;
+  font-size: 1rem;
+  width: 100%;
+  background-color: #333; /* Fondo oscuro en los campos */
+  color: white;  /* Texto blanco para contraste */
+}
+
+.input:focus {
+  outline: none;
+  border-color: #4CAF50;  /* Resalta con verde cuando está enfocado */
+  background-color: #444; /* Fondo ligeramente más claro en focus */
+}
+
+button {
+  background-color: #4CAF50;  /* Color verde para el botón */
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+button:active {
+  background-color: #3c8c3b;
+}
+
+/* Results display */
+.result {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #eaf7e4;
+  border: 1px solid #4CAF50;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.result h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #4CAF50;
+}
+
+.result p {
+  font-size: 1.25rem;
+  color: #333;
+  font-weight: bold;
+}
+
+/* Auto Inputs for Lote data */
+.auto-inputs {
+  background-color: #3e3e52;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.auto-inputs input {
+  background-color: #444;
+  cursor: not-allowed;
+}
+
+.manual-inputs {
+  background-color: #2b2b3e;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.manual-inputs input {
+  background-color: #333;
+}
+
+.select-lote {
+  margin-top: 20px;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+  .simulador-container {
+    width: 95%;
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  .form-section {
+    margin-bottom: 15px;
+  }
+
+  button {
+    font-size: 1rem;
+    padding: 8px;
+  }
+}
